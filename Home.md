@@ -3,7 +3,7 @@
 ## HowTo:
 - [Request](https://github.com/AlexanderStruck/WebAPIToolkit/wiki/WebAPIToolkit.Web.Request)
 - [Retrieve](https://github.com/AlexanderStruck/WebAPIToolkit/wiki/WebAPIToolkit.Web.Retrieve)
-
+- [RetrieveWithParams](https://github.com/AlexanderStruck/WebAPIToolkit/wiki/WebAPIToolkit.Web.RetrieveWithParams)
 
 - Working with the results
 
