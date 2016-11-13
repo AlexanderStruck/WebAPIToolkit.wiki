@@ -9,6 +9,7 @@
 
 * [Create](https://github.com/AlexanderStruck/WebAPIToolkit/wiki/WebAPIToolkit.Web.Create)
 * [Update](https://github.com/AlexanderStruck/WebAPIToolkit/wiki/WebAPIToolkit.Web.Update)
+* [Delete](https://github.com/AlexanderStruck/WebAPIToolkit/wiki/WebAPIToolkit.Web.Delete)
 
 - Working with the results
 
