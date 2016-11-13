@@ -2,7 +2,7 @@
 ### WebAPIToolkit.Web.Update(entityName, id, jsonObject, callback)
 
 # Description:
-Creates a record
+Updates a record
 
 # Parameters:
 - entityName(string): Logicalname of the entity
