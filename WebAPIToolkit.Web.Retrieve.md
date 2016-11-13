@@ -1,6 +1,9 @@
-### Method: WebAPIToolkit.Web.Retrieve (entityName, id, columnSet, callback)
+# Method:
+### **WebAPIToolkit.Web.Retrieve (entityName, id, columnSet, callback)**
+
 # Description:
 Retrieves for the given entity a record with the given id and the given columns
+
 # Parameters:
 - entityName (string): Logicalname of the entity
 - id (GUID): GUID of the record
