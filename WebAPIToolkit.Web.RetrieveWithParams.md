@@ -14,4 +14,4 @@ Retrieves for the given entity a record with the given id and the given columns
 Result of the request if sync (Single object)
 
 ## Sample:
-var RetrievedAccount = WebAPIToolkit.Web.RetrieveWithParams(entityName, ID,  "$select=name,creditonhold,description,revenue,accountcategorycode,address1_latitude,_primarycontactid_value,_ownerid_value");
+var RetrievedAccount = WebAPIToolkit.Web.RetrieveWithParams("account, "4c049975-9ba9-e611-80d7-000c29881d41",  "$select=name,creditonhold,description,revenue,accountcategorycode,address1_latitude,_primarycontactid_value,_ownerid_value");
