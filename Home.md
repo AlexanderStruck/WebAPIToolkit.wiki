@@ -1,11 +1,14 @@
 ### Web-API Toolkit - JavaScript library to work with the WebAPI for Microsoft Dynamics CRM 2016 / Dynamics 365
 
 ## HowTo:
-- [Request](https://github.com/AlexanderStruck/WebAPIToolkit/wiki/WebAPIToolkit.Web.Request)
-- [Retrieve](https://github.com/AlexanderStruck/WebAPIToolkit/wiki/WebAPIToolkit.Web.Retrieve)
-- [RetrieveWithParams](https://github.com/AlexanderStruck/WebAPIToolkit/wiki/WebAPIToolkit.Web.RetrieveWithParams)
-- [Fetch](https://github.com/AlexanderStruck/WebAPIToolkit/wiki/WebAPIToolkit.Web.Fetch)
 
+* [Request](https://github.com/AlexanderStruck/WebAPIToolkit/wiki/WebAPIToolkit.Web.Request)
+* [Retrieve](https://github.com/AlexanderStruck/WebAPIToolkit/wiki/WebAPIToolkit.Web.Retrieve)
+* [RetrieveWithParams](https://github.com/AlexanderStruck/WebAPIToolkit/wiki/WebAPIToolkit.Web.RetrieveWithParams)
+* [Fetch](https://github.com/AlexanderStruck/WebAPIToolkit/wiki/WebAPIToolkit.Web.Fetch)
+
+* [Create](https://github.com/AlexanderStruck/WebAPIToolkit/wiki/WebAPIToolkit.Web.Create)
+* [Update](https://github.com/AlexanderStruck/WebAPIToolkit/wiki/WebAPIToolkit.Web.Update)
 
 - Working with the results
 
