@@ -4,6 +4,8 @@
 - [Request](https://github.com/AlexanderStruck/WebAPIToolkit/wiki/WebAPIToolkit.Web.Request)
 - [Retrieve](https://github.com/AlexanderStruck/WebAPIToolkit/wiki/WebAPIToolkit.Web.Retrieve)
 - [RetrieveWithParams](https://github.com/AlexanderStruck/WebAPIToolkit/wiki/WebAPIToolkit.Web.RetrieveWithParams)
+- [Fetch](https://github.com/AlexanderStruck/WebAPIToolkit/wiki/WebAPIToolkit.Web.Fetch)
+
 
 - Working with the results
 
