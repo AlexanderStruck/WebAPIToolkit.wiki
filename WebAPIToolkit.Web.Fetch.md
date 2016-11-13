@@ -12,11 +12,12 @@ Sends a FetchXML-request
 Result of the request if sync
 
 ## Sample:
-> var Contacts = WebAPIToolkit.Web.Fetch(<fetch mapping="logical" version=\"1.0\"><entity name=\"contact\">"
->             "<attribute name=\"contactid\" />"
->             "<attribute name=\"fullname\" />"
->             "<filter type=\"or\">"
->                 "<condition attribute=\"statecode\" operator=\"eq\" value=\"0\" />"
->             "</filter>"
->         "</entity>"
->     "</fetch>");
+> var Contacts = WebAPIToolkit.Web.Fetch("<fetch mapping="logical" version="1.0">
+>        <entity name="contact">
+>             <attribute name="contactid" />
+>             <attribute name="fullname" />
+>             <filter type="or">
+>                 <condition attribute="statecode" operator="eq" value="0" />
+>             </filter>
+>         </entity>
+>     </fetch>");
