@@ -10,7 +10,7 @@ Creates a record
 - callback (function): Callback-method if async
 
 # Result: 
-ID of the created record if sync
+ID of the created record if synchronus.
 
 ## Sample:
     var NewAccount = new WebAPIToolkit.BusinessEntity(entityName);
